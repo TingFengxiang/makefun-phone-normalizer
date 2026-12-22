@@ -1,2 +1,2 @@
-// Entrypoint: implementation lives in main.mjs to avoid type-stripping cost.
+// Only this import needs to pass through Node's TypeScript loader.
 import './main.mjs';
